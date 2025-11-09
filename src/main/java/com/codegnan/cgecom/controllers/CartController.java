@@ -1,11 +1,9 @@
 package com.codegnan.cgecom.controllers;
-
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -13,7 +11,6 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseBody;
-
 import com.codegnan.cgecom.model.Order;
 import com.codegnan.cgecom.model.OrderItem;
 import com.codegnan.cgecom.model.Product;
@@ -21,9 +18,7 @@ import com.codegnan.cgecom.model.User;
 import com.codegnan.cgecom.service.iface.OrderService;
 import com.codegnan.cgecom.service.iface.ProductService;
 import com.codegnan.cgecom.service.impl.RazorpayService;
-
 import jakarta.servlet.http.HttpSession;
-
 @Controller
 @RequestMapping("/cart")
 public class CartController {

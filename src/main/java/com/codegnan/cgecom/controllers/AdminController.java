@@ -6,7 +6,6 @@ import jakarta.servlet.http.HttpSession;
 @Controller
 @RequestMapping("/admin")
 public class AdminController {
-
     @GetMapping("/dashboard")
     public String adminDashboard(HttpSession session) {
         // Check if the logged-in user is an admin

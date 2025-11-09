@@ -1,7 +1,5 @@
 package com.codegnan.cgecom.model;
-
 import jakarta.persistence.*;
-
 @Entity
 @Table(name = "order_items")
 public class OrderItem {

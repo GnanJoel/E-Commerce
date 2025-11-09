@@ -1,21 +1,16 @@
 package com.codegnan.cgecom.controllers;
-
 import java.io.IOException;
 import java.util.List;
-
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
-
 import com.codegnan.cgecom.model.Product;
 import com.codegnan.cgecom.model.User;
 import com.codegnan.cgecom.service.iface.ProductService;
-
 import jakarta.servlet.http.HttpSession;
-
 @Controller
 public class ProductController {
 

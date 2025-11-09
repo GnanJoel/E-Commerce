@@ -1,9 +1,6 @@
 package com.codegnan.cgecom.service.iface;
-
 import java.util.List;
-
 import com.codegnan.cgecom.model.User;
-
 public interface UserService {
     User authenticate(String username, String password);
     public User createUser(String username, String password, String role,String phoneNumber,String email);
